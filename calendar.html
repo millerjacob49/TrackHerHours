@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Home</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <style>
+        .day-cell {
+            height: 8.5em;
+        }
+
+        .day-cell:hover,
+        .calendar-week-total:hover {
+            cursor: pointer;
+        }
+
+        .shadow-inset {
+            box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.15);
+        }
+
+        .other-month {
+            background-color: gainsboro;
+        }
+
+        .isToday {
+            background-color: lightcoral;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="header"></div>
+
+    <main class="container">
+        <div id="calendar">
+            <div id="calendar-controls" class="m-2">
+                <div class="row">
+                    <div class="col-3">
+                        <div class="btn-group">
+                            <button class="btn btn-sm btn-outline-primary">Category</button>
+                            <button class="btn btn-sm btn-primary shadow-inset">Calendar</button>
+                        </div>
+                    </div>
+                    <div class="col"></div>
+                    <div class="col-6 d-flex justify-content-end">
+                        <div class="btn-group" role="group">
+                            <button type="button" id="prev-month-btn" class="btn btn-sm btn-primary">Prev</button>
+                            <button type="button" id="month-display" disabled class="btn btn-sm btn-outline-primary"></button>
+                            <button type="button" id="next-month-btn" class="btn btn-sm btn-primary">Next</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div id="calendar-body">
+            </div>
+        </div>
+    </main>
+
+    <div id="footer-placeholder"></div>
+</body>
+
+<script src="header.js"></script>
+<script src="js/calendar/handlers.js"></script>
+<script src="js/calendar/listeners.js"></script>
+<script src="js/calendar/calendar.js"></script>
+<script src="calendar-modal.js"></script>
+<script>
+    init()
+</script>
+
+</html>

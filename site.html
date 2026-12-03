@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Home</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+</head>
+
+<body>
+    <div id="header"></div>
+
+    <main>
+        <div class="content container">
+            <h1>My Sites & Supervisors</h1>
+            <p>To create a new site, click the "Add a Site" button. To add a supervisor to one of your sites, click the
+                "Add
+                supervisor" button.</p>
+            <a class="btn btn-primary" href="upsert_site.html">Add a Site</a>
+            <div class="site-table">
+
+                <div class="table border p-2">
+                    <div class="table-header">
+                        <div class="row border-bottom">
+                            <div class="col-8">
+                                <h5>Model.SiteName</h5>
+                                <p>Model.AddressInfo Model.PhoneNum</p>
+                            </div>
+                            <div class="col-2">
+                                <a class="btn btn-secondary">Edit site</a>
+                            </div>
+                            <div class="col-2">
+                                <a class="btn btn-secondary">Add Supervisor</a>
+                            </div>
+                        </div>
+                    </div>
+                    <table class="table">
+                        <thead>
+                            <tr>
+                                <th>First Name</th>
+                                <th>Last Name</th>
+                                <th>Phone</th>
+                                <th>Email</th>
+                                <th>Lic. Type</th>
+                                <th>St. Licensed</th>
+                                <th>Status</th>
+                                <th></th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th>Model.Fake</th>
+                                <th>Model.McFaker</th>
+                                <th>Model.Phone</th>
+                                <th>Model.Email</th>
+                                <th>Model.LicType</th>
+                                <th>Model.StateLicensed</th>
+                                <th>Model.Status</th>
+                                <th>
+                                    <a href="/index.html">Edit</a>
+                                    |
+                                    <a href="/index.html">Move Supervisor</a>
+                                </th>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <div id="footer-placeholder"></div>
+</body>
+
+<script src="header.js"></script>
+
+</html>
